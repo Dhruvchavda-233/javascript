@@ -123,13 +123,20 @@ let ui = document.querySelector("#user")
 let pw=document.querySelector("#pass")
 
 form.addEventListener('submit',function(e)
-{
+{ 
     e.preventDefault()
-    console.dir(this)
+    console.dir(this) 
    
     // console.log(ui.value)
     // console.log(pw.value)
-    alert(`user name${ui.value},password${pw.value}`)
+    alert(`user name${ui.value},password${pw.value}`)  
+
+    
 })
+let h1 = document.querySelector("h1")
+    h1.addEventListener("click",function(){
+        console.log("para was clicked")
+        
+    })
 
 
